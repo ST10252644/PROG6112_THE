@@ -1,0 +1,5 @@
+Agent Location: Cape Town
+Estate Agent Name: cherika
+Property Price: 1000.0
+Commission Percentage: 1.0%
+Commission: 10.0

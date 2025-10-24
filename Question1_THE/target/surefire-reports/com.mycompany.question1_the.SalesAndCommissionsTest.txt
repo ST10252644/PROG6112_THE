@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.question1_the.SalesAndCommissionsTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.033 s <<< FAILURE! - in com.mycompany.question1_the.SalesAndCommissionsTest
+testCalculateTotalSales  Time elapsed: 0.025 s  <<< ERROR!
+java.lang.UnsupportedOperationException: Not supported yet.
+	at com.mycompany.question1_the.SalesAndCommissionsTest.testCalculateTotalSales(SalesAndCommissionsTest.java:21)
+

@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.question2_the.EstateAgentTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.023 s <<< FAILURE! - in com.mycompany.question2_the.EstateAgentTest
+testValidateData  Time elapsed: 0.018 s  <<< ERROR!
+java.lang.RuntimeException: Uncompilable code - incompatible types: javax.swing.JTextField cannot be converted to java.lang.String
+	at com.mycompany.question2_the.EstateAgentTest.testValidateData(EstateAgentTest.java:45)
+
